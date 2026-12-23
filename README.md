@@ -1,1 +1,1 @@
-# final-project-helm
+# student-management-helm

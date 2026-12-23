@@ -1,4 +1,4 @@
 replicaCount: 1
 image: 
-  name: binitmaharjan/finalproject
+  name: binitmaharjan/student_management
   tag: "2"

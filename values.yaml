@@ -1,11 +1,11 @@
 frontend_chart:
   replicaCount: 1
   image: 
-    name: binitmaharjan/finalproject
+    name: binitmaharjan/student_management
     tag: "latest"
 
 backend_chart:
   replicaCount: 1
   image: 
-    name: binitmaharjan/finalbackend
+    name: binitmaharjan/student_management_backend
     tag: "latest"
